@@ -92,7 +92,7 @@ Three.js · MediaPipe Hand Landmarker · WebXR · Web Speech API · Flask · Ant
 
 ## Notes
 
-- The built-in robots are representative models made for teaching. They are not manufacturer CAD or official specifications. The humanoid follows the publicly shown layout of humanoids such as Tesla Optimus and is not affiliated with or endorsed by Tesla.
+- The built-in robots are representative models made for teaching. They are not manufacturer CAD or official specifications. The humanoid is a generic general-purpose layout and is not based on, affiliated with or endorsed by any robot maker.
 - AI answers and Photo AI labels can be wrong; positions on photos are approximate.
 - AR needs a WebXR-capable device (Chrome on an ARCore Android phone, or the Meta Quest browser). iPhone Safari does not support WebXR AR.
 
